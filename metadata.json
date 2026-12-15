@@ -1,0 +1,6 @@
+{
+  "uuid": "bandwidth-meter@local",
+  "name": "Bandwidth Meter",
+  "description": "Tiny panel meter showing live download (green) and upload (red) speed.",
+  "shell-version": ["48", "49", "50"]
+}
